@@ -5,7 +5,7 @@
 I turn physical models into simulation code, then check the results against theory and experiments.
 I completed my PhD work at TU Berlin (2022–2026), simulating how bacteria swim in fluids and near surfaces.
 
-**I am looking for engineering or software roles** in simulation, scientific computing or data, around Aachen or in Belgium.
+**I am looking for engineering or software roles** in simulation, scientific computing or data, in France, Belgium or around Aachen.
 
 ## PhD project: simulating a swimming *E. coli*
 
@@ -33,7 +33,7 @@ I built on my research group's existing GPU fluid solver. My main contributions:
 ## Skills
 
 - **Languages:** Python, C++, CUDA
-- **Simulation:** particle-based fluids (MPCD), Monte Carlo, molecular dynamics, finite elements
+- **Simulation:** particle-based fluids (MPCD), Monte Carlo, molecular dynamics
 - **Tools:** Linux, Git, Slurm, HDF5, PyVista
 
 ## About the repositories here
